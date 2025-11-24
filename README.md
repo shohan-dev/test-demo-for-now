@@ -1,1 +1,11 @@
-# test-demo-for-now
+
+  # Portfolio Hero Section
+
+  This is a code bundle for Portfolio Hero Section. The original project is available at https://www.figma.com/design/lDIVbW9lqKDwxI3TNIUr5Y/Portfolio-Hero-Section.
+
+  ## Running the code
+
+  Run `npm i` to install the dependencies.
+
+  Run `npm run dev` to start the development server.
+  
